@@ -1,0 +1,6 @@
+{
+  "name": "StoryTime Maker",
+  "description": "Interactive storybook generator for kids that writes custom tales, reads them aloud with friendly AI voices, illustrates pages with high-quality Imagen drawings, and includes a magical Story Buddy chatbot.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
